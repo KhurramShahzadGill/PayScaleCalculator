@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Punjab Govt Pay Scale Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="calculator-container">
+        <h1>Pay Scale Calculator</h1>
+        <div class="input-group">
+            <label for="bps">Select BPS</label>
+            <select id="bps" onchange="updateScaleRange()">
+                <option value="1">BPS-1</option>
+                <option value="2">BPS-2</option>
+                <option value="3">BPS-3</option>
+                <option value="4">BPS-4</option>
+                <option value="5">BPS-5</option>
+                <option value="6">BPS-6</option>
+                <option value="7">BPS-7</option>
+                <option value="8">BPS-8</option>
+                <option value="9">BPS-9</option>
+                <option value="10">BPS-10</option>
+                <option value="11">BPS-11</option>
+                <option value="12">BPS-12</option>
+                <option value="13">BPS-13</option>
+                <option value="14">BPS-14</option>
+                <option value="15">BPS-15</option>
+                <option value="16">BPS-16</option>
+                <option value="17">BPS-17</option>
+                <option value="18">BPS-18</option>
+                <option value="19">BPS-19</option>
+                <option value="20">BPS-20</option>
+                <option value="21">BPS-21</option>
+                <option value="22">BPS-22</option>
+            </select>
+        </div>
+        <div class="input-group">
+            <label for="year">Select Year</label>
+            <select id="year" onchange="updateScaleRange()">
+                <option value="1987">1987</option>
+                <option value="1991">1991</option>
+                <option value="1994">1994</option>
+                <option value="2001">2001</option>
+                <option value="2005">2005</option>
+                <option value="2007">2007</option>
+                <option value="2008">2008</option>
+                <option value="2011">2011</option>
+                <option value="2015">2015</option>
+                <option value="2016">2016</option>
+                <option value="2017">2017</option>
+                <option value="2022">2022</option>
+            </select>
+        </div>
+        <div class="input-group">
+            <label for="runningPay">Enter Running Basic Pay</label>
+            <input type="number" id="runningPay" min="0" placeholder="e.g., 16480">
+        </div>
+        <div class="action-buttons">
+            <button class="action-button" data-action="increment" onclick="selectAction('increment')">Add Increment</button>
+            <button class="action-button" data-action="revise" onclick="selectAction('revise')">Revise Pay Scale</button>
+            <button class="action-button" data-action="upgrade" onclick="selectAction('upgrade')">Scale Upgrade</button>
+        </div>
+        <div class="input-group" id="newBpsDropdown">
+            <label for="newBps">Select New BPS</label>
+            <select id="newBps">
+                <option value="1">BPS-1</option>
+                <option value="2">BPS-2</option>
+                <option value="3">BPS-3</option>
+                <option value="4">BPS-4</option>
+                <option value="5">BPS-5</option>
+                <option value="6">BPS-6</option>
+                <option value="7">BPS-7</option>
+                <option value="8">BPS-8</option>
+                <option value="9">BPS-9</option>
+                <option value="10">BPS-10</option>
+                <option value="11">BPS-11</option>
+                <option value="12">BPS-12</option>
+                <option value="13">BPS-13</option>
+                <option value="14">BPS-14</option>
+                <option value="15">BPS-15</option>
+                <option value="16">BPS-16</option>
+                <option value="17">BPS-17</option>
+                <option value="18">BPS-18</option>
+                <option value="19">BPS-19</option>
+                <option value="20">BPS-20</option>
+                <option value="21">BPS-21</option>
+                <option value="22">BPS-22</option>
+            </select>
+        </div>
+        <button onclick="calculatePay()">Calculate Now</button>
+        <div id="result"></div>
+        <div class="footer">
+            <span class="developer-info"><span class="developer-name">Developed by Khurram Gill</span> <img src="khurram_gill.jpg" alt="Khurram Gill" class="developer-image"></span>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'919fd727ebba44ee',t:'MTc0MDkwNzQ1OS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>
+</body>
+</html>
